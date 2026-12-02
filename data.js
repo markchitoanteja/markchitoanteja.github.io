@@ -2156,7 +2156,7 @@ window.paymentData = {
         "amount": 800,
         "dueDate": "5",
         "status": "Fully Paid",
-        "receiptNumber": "NOV-2026-006"
+        "receiptNumber": "NOV-2026-029"
       },
       {
         "name": "Marvin Bejar",
@@ -2246,8 +2246,8 @@ window.paymentData = {
         "name": "Rona Lazarra",
         "amount": 800,
         "dueDate": "15",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "NOV-2026-030"
       },
       {
         "name": "Edmund Guasis",
@@ -2293,10 +2293,10 @@ window.paymentData = {
       },
       {
         "name": "John Paul Madeja",
-        "amount": 800,
+        "amount": 1200,
         "dueDate": "20",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "NOV-2026-029"
       },
       {
         "name": "Rina Samantila",

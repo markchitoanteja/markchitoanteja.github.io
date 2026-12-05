@@ -2365,8 +2365,8 @@ window.paymentData = {
         "name": "Marie Vic Gupa",
         "amount": 800,
         "dueDate": "30",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "NOV-2026-031"
       },
       {
         "name": "Marco Madeja",
@@ -2414,9 +2414,9 @@ window.paymentData = {
       },
       {
         "name": "Jeffrey Lazarra",
-        "amount": 400,
+        "amount": 500,
         "dueDate": "5",
-        "status": "Unpaid",
+        "status": "Partially Paid",
         "receiptNumber": null
       },
       {
@@ -2486,8 +2486,8 @@ window.paymentData = {
         "name": "Normita Anteja",
         "amount": 800,
         "dueDate": "10",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-002"
       },
       {
         "name": "Josephine Macawile Taan",

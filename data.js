@@ -1,6 +1,6 @@
 
 window.paymentData = {
-  "activeMonth": "November-2026",
+  "activeMonth": "December-2026",
   "months": {
     "January-2026": [
       {
@@ -2528,8 +2528,8 @@ window.paymentData = {
         "name": "Rona Lazarra",
         "amount": 800,
         "dueDate": "15",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-003"
       },
       {
         "name": "Edmund Guasis",

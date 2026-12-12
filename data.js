@@ -1,6 +1,6 @@
 
 window.paymentData = {
-  "activeMonth": "December-2026",
+  "activeMonth": "November-2026",
   "months": {
     "January-2026": [
       {
@@ -2358,8 +2358,8 @@ window.paymentData = {
         "name": "Jonathan Madeja",
         "amount": 800,
         "dueDate": "30",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "NOV-2026-033"
       },
       {
         "name": "Marie Vic Gupa",
@@ -2379,8 +2379,8 @@ window.paymentData = {
         "name": "Vilma Abit",
         "amount": 800,
         "dueDate": "30",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "NOV-2026-034"
       },
       {
         "name": "Vilma Lazarra",
@@ -2393,8 +2393,8 @@ window.paymentData = {
         "name": "Zoe Bayo",
         "amount": 500,
         "dueDate": "30",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "NOV-2026-032"
       },
       {
         "name": "Divina Libanan",
@@ -2430,15 +2430,15 @@ window.paymentData = {
         "name": "Marshel Lazarra",
         "amount": 600,
         "dueDate": "5",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-010"
       },
       {
         "name": "Maruja Baldago Orale",
         "amount": 800,
         "dueDate": "5",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-008"
       },
       {
         "name": "Marvin Bejar",
@@ -2458,15 +2458,15 @@ window.paymentData = {
         "name": "Rosie Samsona",
         "amount": 800,
         "dueDate": "5",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-007"
       },
       {
         "name": "Cristina Galicia",
         "amount": 800,
         "dueDate": "10",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-009"
       },
       {
         "name": "Emma Renon",
@@ -2493,15 +2493,15 @@ window.paymentData = {
         "name": "Josephine Macawile Taan",
         "amount": 1200,
         "dueDate": "10",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-004"
       },
       {
         "name": "Sharon Diu",
         "amount": 1200,
         "dueDate": "10",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-005"
       },
       {
         "name": "Ryan Lomuntad",
@@ -2514,8 +2514,8 @@ window.paymentData = {
         "name": "Annabel Macawile Mandariza",
         "amount": 800,
         "dueDate": "15",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-006"
       },
       {
         "name": "Blessie Comeo",

@@ -1,6 +1,6 @@
 
 window.paymentData = {
-  "activeMonth": "November-2026",
+  "activeMonth": "December-2026",
   "months": {
     "January-2026": [
       {
@@ -2323,8 +2323,8 @@ window.paymentData = {
         "name": "Christian Paul Duran Montallana",
         "amount": 800,
         "dueDate": "25",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "NOV-2026-035"
       },
       {
         "name": "Edna Norombaba",
@@ -2400,8 +2400,8 @@ window.paymentData = {
         "name": "Divina Libanan",
         "amount": 800,
         "dueDate": "30",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "NOV-2026-036"
       }
     ],
     "December-2026": [
@@ -2409,15 +2409,15 @@ window.paymentData = {
         "name": "Farven Alota",
         "amount": 800,
         "dueDate": "5",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-012"
       },
       {
         "name": "Jeffrey Lazarra",
-        "amount": 500,
+        "amount": 800,
         "dueDate": "5",
-        "status": "Partially Paid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-011"
       },
       {
         "name": "Lyka Nicart",
@@ -2479,8 +2479,8 @@ window.paymentData = {
         "name": "Freddie Oros",
         "amount": 800,
         "dueDate": "10",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-013"
       },
       {
         "name": "Normita Anteja",

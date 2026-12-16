@@ -1,6 +1,6 @@
 
 window.paymentData = {
-  "activeMonth": "December-2026",
+  "activeMonth": "November-2026",
   "months": {
     "January-2026": [
       {
@@ -2451,8 +2451,8 @@ window.paymentData = {
         "name": "Mercia Borja",
         "amount": 800,
         "dueDate": "5",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-015"
       },
       {
         "name": "Rosie Samsona",
@@ -2472,8 +2472,8 @@ window.paymentData = {
         "name": "Emma Renon",
         "amount": 800,
         "dueDate": "10",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-014"
       },
       {
         "name": "Freddie Oros",
@@ -2507,8 +2507,8 @@ window.paymentData = {
         "name": "Ryan Lomuntad",
         "amount": 800,
         "dueDate": "10",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-016"
       },
       {
         "name": "Annabel Macawile Mandariza",
@@ -2521,8 +2521,8 @@ window.paymentData = {
         "name": "Blessie Comeo",
         "amount": 800,
         "dueDate": "15",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-017"
       },
       {
         "name": "Rona Lazarra",
@@ -2535,22 +2535,22 @@ window.paymentData = {
         "name": "Edmund Guasis",
         "amount": 800,
         "dueDate": "15",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-018"
       },
       {
         "name": "Merlin Oros",
         "amount": 500,
         "dueDate": "15",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-019"
       },
       {
         "name": "Merlin Oros 2",
         "amount": 800,
         "dueDate": "15",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-020"
       },
       {
         "name": "Tammy",

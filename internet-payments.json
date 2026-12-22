@@ -2329,8 +2329,8 @@
         "name": "Edna Norombaba",
         "amount": 600,
         "dueDate": "25",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "NOV-2026-038"
       },
       {
         "name": "Jovelyn Cañete",
@@ -2385,8 +2385,8 @@
         "name": "Vilma Lazarra",
         "amount": 800,
         "dueDate": "30",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "NOV-2026-037"
       },
       {
         "name": "Zoe Bayo",

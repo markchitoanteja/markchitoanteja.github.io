@@ -1,5 +1,5 @@
 {
-  "activeMonth": "November-2026",
+  "activeMonth": "December-2026",
   "months": {
     "January-2026": [
       {
@@ -2562,8 +2562,8 @@
         "name": "Gemalyn Nebril",
         "amount": 800,
         "dueDate": "20",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-021"
       },
       {
         "name": "Jayson Macawile",
@@ -2583,15 +2583,15 @@
         "name": "Rina Samantila",
         "amount": 800,
         "dueDate": "20",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-022"
       },
       {
         "name": "Bonafacia Cesista",
         "amount": 800,
         "dueDate": "25",
-        "status": "Unpaid",
-        "receiptNumber": null
+        "status": "Fully Paid",
+        "receiptNumber": "DEC-2026-023"
       },
       {
         "name": "Candy Nebrida",

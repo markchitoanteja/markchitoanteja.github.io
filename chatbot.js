@@ -1,25 +1,65 @@
 const companyKnowledge = {
     company: {
         name: "Kuya Mark Wi-Fi",
-        owner: "Mark (known as Kuya Mark)",
-        summary: "Kuya Mark Wi-Fi provides practical internet and Piso Wi-Fi installation services for homes, businesses, and communities.",
-        approach: "The focus is on straightforward setups, clear guidance, and help with connectivity."
+        owner: "Mark Chito Anteja",
+        location: "Brgy. Dao, Oras, Eastern Samar",
+        summary: "Kuya Mark Wi-Fi provides internet installation, Piso Wi-Fi systems, computer and printer repair, networking, and technical services.",
+        registration: "Kuya Mark Wi-Fi is presented as a registered local business, with Barangay and DTI certificates shown on the website."
     },
     services: [
         {
             name: "Internet installation",
-            details: "Network planning, router setup, cable management, and internet deployment for homes and businesses."
+            details: "Router configuration, Wi-Fi deployment, network expansion, cable management, and internet setup for homes and businesses."
         },
         {
             name: "Piso Wi-Fi installation",
-            details: "Piso Wi-Fi machine installation, hotspot configuration, and user access management for shared internet access."
+            details: "Piso Wi-Fi system installation, hotspot configuration, user management, and bandwidth optimization."
         },
         {
-            name: "Technical support",
-            details: "Assistance and troubleshooting for internet and Wi-Fi setup questions."
+            name: "Computer repair and maintenance",
+            details: "PC troubleshooting, software installation, hardware upgrades, system optimization, and preventive maintenance."
+        },
+        {
+            name: "Printer setup and repair",
+            details: "Printer installation, driver configuration, network printing setup, troubleshooting, and maintenance."
+        },
+        {
+            name: "Capstone projects and tech solutions",
+            details: "Technical implementation, system integration, and custom technology solutions."
+        },
+        {
+            name: "Other technical services",
+            details: "Device setup, software configuration, data recovery, backups, and technical consulting."
         }
     ],
-    contact: "I don't have published phone, email, pricing, or location details. Use the service links on this page to review what Kuya Mark Wi-Fi offers."
+    plans: [
+        {
+            speed: "25 Mbps",
+            price: "₱799/month"
+        },
+        {
+            speed: "50 Mbps",
+            price: "₱1,199/month"
+        }
+    ],
+    planFeatures: [
+        "UPS with up to 3 hours of backup",
+        "dual-band 2.4 GHz and 5 GHz router",
+        "professional installation",
+        "technical support"
+    ],
+    installation: {
+        fee: "₱1,500",
+        promotion: "One month of free internet is provided separately from the one-time installation fee.",
+        billing: "Monthly billing begins one month after the official installation date."
+    },
+    contact: {
+        mobile: "+63 951 181 6599",
+        landline: "055 857 3959",
+        email: "00anteja23@gmail.com",
+        website: "https://kuyamarkwifi.com",
+        facebook: "https://www.facebook.com/markchito"
+    }
 };
 
 const chatPanel = document.getElementById("chat-panel");
@@ -53,32 +93,54 @@ function answerQuestion(question) {
     if (hasAny("hello", "hi", "hey", "good morning", "good afternoon")) {
         return `Hello! I'm here to answer basic questions about ${companyKnowledge.company.name}.`;
     }
-    if (hasAny("price", "cost", "how much", "rate", "fee", "quote")) {
-        return companyKnowledge.contact;
+    if (hasAny("who", "owner", "about you", "about yourself", "about kuya", "about mark")) {
+        return `The owner is ${companyKnowledge.company.owner}.`;
     }
-    if (hasAny("where", "location", "address", "area", "service area", "phone", "contact", "email", "number")) {
-        return companyKnowledge.contact;
+    if (hasAny("where", "location", "address", "area", "service area")) {
+        return `Kuya Mark Wi-Fi serves ${companyKnowledge.company.location}.`;
     }
-    if (hasAny("who", "owner", "mark", "about you", "about kuya")) {
-        return `The owner is ${companyKnowledge.company.owner}. ${companyKnowledge.company.summary}`;
+    if (hasAny("phone", "contact", "email", "number", "call", "facebook")) {
+        const { mobile, landline, email, website, facebook } = companyKnowledge.contact;
+        return `Mobile: ${mobile}\nLandline: ${landline}\nEmail: ${email}\nWebsite: ${website}\nFacebook: ${facebook}`;
     }
-    if (hasAny("company", "business", "businesses")) {
-        return `${companyKnowledge.company.name}: ${companyKnowledge.company.summary} ${companyKnowledge.company.approach}`;
+    if (hasAny("installation fee", "install fee", "setup fee")) {
+        const { fee, promotion, billing } = companyKnowledge.installation;
+        return `The one-time installation fee is ${fee}. ${promotion} ${billing}`;
+    }
+    if (hasAny("billing", "bill", "pay", "payment date", "first payment")) {
+        return `${companyKnowledge.installation.billing} ${companyKnowledge.installation.promotion}`;
+    }
+    if (hasAny("price", "cost", "how much", "rate", "fee", "quote")
+        && hasAny("piso", "hotspot", "computer", "pc", "repair", "printer", "capstone")) {
+        return `A separate price for that service isn't listed. Call ${companyKnowledge.contact.mobile} or email ${companyKnowledge.contact.email} to ask for a quote.`;
+    }
+    if (hasAny("price", "cost", "how much", "rate", "fee", "quote", "plan", "plans", "mbps")) {
+        const requestedPlan = companyKnowledge.plans.find(plan => words.has(plan.speed.split(" ")[0]));
+        const plans = requestedPlan ? [requestedPlan] : companyKnowledge.plans;
+        const planDetails = plans.map(plan => `${plan.speed}: ${plan.price}`).join("\n");
+        const features = companyKnowledge.planFeatures.join(", ");
+        return `${planDetails}\nIncludes: ${features}.\nOne-time installation fee: ${companyKnowledge.installation.fee}. ${companyKnowledge.installation.promotion}`;
     }
     if (hasAny("piso", "hotspot", "shared", "coin")) {
         const service = companyKnowledge.services[1];
         return `${service.name}: ${service.details}`;
     }
-    if (hasAny("internet", "router", "home", "homes", "install", "installation", "setup", "service", "services", "offer", "wifi")) {
+    if (hasAny("computer", "pc", "repair", "printer", "capstone", "project")) {
         return companyKnowledge.services.map(service => `${service.name}: ${service.details}`).join("\n\n");
     }
+    if (hasAny("registered", "registration", "license", "licensed", "certificate")) {
+        return companyKnowledge.company.registration;
+    }
+    if (hasAny("company", "business", "businesses", "what do you do", "service", "services", "offer", "internet", "router", "home", "homes", "install", "installation", "setup", "wifi")) {
+        return `${companyKnowledge.company.summary}\n\n${companyKnowledge.services.map(service => `${service.name}: ${service.details}`).join("\n\n")}`;
+    }
     if (hasAny("support", "troubleshoot", "help", "problem", "issue")) {
-        return `${companyKnowledge.services[2].details} ${companyKnowledge.company.approach}`;
+        return "Technical support is available for internet, computers, printers, and other listed technical services.";
     }
     if (hasAny("start", "get started", "project", "need", "recommend")) {
-        return `Tell me what kind of connection you're looking for. ${companyKnowledge.services.map(service => service.name).join(", ")} are the main services described on this page.`;
+        return `Kuya Mark Wi-Fi offers ${companyKnowledge.services.map(service => service.name).join(", ")}. Call ${companyKnowledge.contact.mobile} or email ${companyKnowledge.contact.email} to discuss your needs.`;
     }
-    return `I can answer basic questions about Kuya Mark Wi-Fi, internet installation, Piso Wi-Fi, and support. ${companyKnowledge.contact}`;
+    return `I can answer basic questions about ${companyKnowledge.company.name}, its services, plans, and contact details.`;
 }
 
 function askQuestion(question) {

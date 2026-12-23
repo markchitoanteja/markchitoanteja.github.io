@@ -1,144 +1,864 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#071a2c">
-    <meta name="description"
-        content="Kuya Mark Wi-Fi provides internet installation and Piso Wi-Fi setup for homes, businesses, and communities.">
-    <title>Kuya Mark Wi-Fi | Internet that brings people together</title>
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <title>Kuya Mark Wi-Fi | Internet, Piso Wi-Fi & Technical Services</title>
+    <meta name="description" content="Kuya Mark Wi-Fi provides reliable internet installation, Piso Wi-Fi systems, computer and printer repair, networking, and technical services in Dao, Oras, Eastern Samar.">
+    <meta name="keywords" content="internet installation, piso wifi, computer repair, printer repair, network setup, technical services">
+    <meta name="author" content="Mark Chito Anteja">
+
+    <meta name="business-profile-verification" content="6XPI2a6vcDCQx12NZXmpTLo1sT6NtV-Sb4lwvKnUD80">
+
+    <link rel="icon" href="favicon.ico">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="index-style.css?v=1.3" rel="stylesheet">
     <script src="chatbot.js" defer></script>
 </head>
 
 <body>
-    <header class="site-header">
-        <a class="brand" href="#home" aria-label="Kuya Mark Wi-Fi home">
-            <img src="logo.png" alt="" width="48" height="48">
-            <span>Kuya Mark <span class="brand-light">Wi-Fi</span></span>
-        </a>
-        <nav class="site-nav" aria-label="Main navigation">
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#contact">Contact</a>
-        </nav>
-        <a class="header-cta" href="#services">Explore services <span aria-hidden="true">↗</span></a>
-    </header>
 
-    <main>
-        <section class="hero" id="home">
-            <div class="hero-grid" aria-hidden="true"></div>
-            <div class="hero-content">
-                <p class="eyebrow"><span class="status-dot"></span> Local expertise. Better connections.</p>
-                <h1>Good internet<br>brings us <span>closer.</span></h1>
-                <p class="hero-copy">Thoughtful internet and Piso Wi-Fi setup for homes, small businesses, and the
-                    communities that connect them.</p>
-                <div class="hero-actions">
-                    <a class="button button-primary" href="#services">See what we do <span aria-hidden="true">→</span></a>
-                    <a class="text-link" href="#about">Get to know us <span aria-hidden="true">↓</span></a>
-                </div>
-                <div class="hero-note">
-                    <span class="note-mark" aria-hidden="true">⌁</span>
-                    <span>Practical setups, clear guidance, and help when you need it.</span>
-                </div>
-            </div>
-            <div class="hero-visual" aria-label="Kuya Mark Wi-Fi brand">
-                <div class="orbit orbit-one"></div>
-                <div class="orbit orbit-two"></div>
-                <div class="signal-card">
-                    <img src="logo.png" alt="Kuya Mark Wi-Fi logo" width="180" height="180">
-                    <span class="signal-caption"><span class="status-dot"></span> Connected to what matters</span>
-                </div>
-                <div class="floating-tag tag-home"><span aria-hidden="true">⌂</span> Home Wi-Fi</div>
-                <div class="floating-tag tag-community"><span aria-hidden="true">◎</span> Community Wi-Fi</div>
-                <div class="visual-spark spark-one" aria-hidden="true">✳</div>
-                <div class="visual-spark spark-two" aria-hidden="true">✳</div>
-            </div>
-            <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
-        </section>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid px-3 px-md-5">
+            <a class="navbar-brand d-flex align-items-center" href="#home" title="Kuya Mark Wi-Fi">
+                <img src="logo.png" alt="Kuya Mark Wi-Fi Logo" class="me-2 rounded-circle">
+                <span>Kuya Mark Wi-Fi</span>
+            </a>
 
-        <section class="intro section-wrap" id="about">
-            <div class="section-kicker">A little about us <span>01 / 03</span></div>
-            <div class="intro-layout">
-                <h2>Reliable connections,<br><span>made more personal.</span></h2>
-                <div class="intro-copy">
-                    <p>Kuya Mark Wi-Fi helps people get connected with practical internet installation and Piso Wi-Fi
-                        solutions. We focus on straightforward setups that make sense for each space and the people
-                        using it.</p>
-                    <p>Have a question or a project in mind? Ask our on-page assistant for a quick overview of the
-                        services and company.</p>
-                    <a class="inline-link" href="#contact">Meet your Wi-Fi helper <span aria-hidden="true">↗</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home" onclick="closeMenu()">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about" onclick="closeMenu()">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery" onclick="closeMenu()">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing" onclick="closeMenu()">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services" onclick="closeMenu()">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" onclick="closeMenu()">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#trust" onclick="closeMenu()">Trust</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home" class="hero mt-5 mt-md-0">
+        <div class="container-fluid px-3 px-md-5 hero-content">
+            <img src="logo.png" class="hero-logo rounded-circle" alt="Kuya Mark Wi-Fi Logo">
+
+            <h1>
+                Kuya Mark
+                <span class="gradient-text">Wi-Fi</span>
+            </h1>
+
+            <p class="hero-tagline">Good internet brings us closer.</p>
+            <p class="mt-3 mt-md-4 mb-4 mb-md-5">
+                Professional Internet & Piso Wi-Fi Installation Services.
+                Delivering reliable networking solutions for homes, businesses,
+                schools, stores, and communities.
+            </p>
+
+            <div class="d-flex justify-content-center gap-2 gap-md-3 flex-wrap">
+                <a href="#services" class="btn btn-outline-primary btn-hero rounded-pill fw-semibold">
+                    <i class="bi bi-grid-3x3-gap-fill"></i>
+                    <span>Explore Services</span>
+                </a>
+
+                <a href="#contact" class="btn btn-outline-light btn-hero rounded-pill fw-semibold">
+                    <i class="bi bi-telephone-fill"></i>
+                    <span>Contact Us</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="container stats">
+        <div class="row g-3 g-md-4">
+            <div class="col-md-4 reveal">
+                <div class="stat-card">
+                    <h2>30+</h2>
+                    <p>Installations</p>
                 </div>
             </div>
-            <div class="value-strip">
-                <article class="value-item">
-                    <span class="value-number">01</span>
-                    <div><h3>Made for your space</h3><p>Home and business internet setups.</p></div>
-                </article>
-                <article class="value-item">
-                    <span class="value-number">02</span>
-                    <div><h3>Ready to connect</h3><p>Piso Wi-Fi for shared access.</p></div>
-                </article>
-                <article class="value-item">
-                    <span class="value-number">03</span>
-                    <div><h3>Here to help</h3><p>Friendly guidance and troubleshooting.</p></div>
-                </article>
-            </div>
-        </section>
 
-        <section class="services-section" id="services">
-            <div class="section-wrap">
-                <div class="section-kicker">What we can help with <span>02 / 03</span></div>
-                <div class="services-heading">
-                    <div>
-                        <h2>Connection starts<br>with the <span>right setup.</span></h2>
+            <div class="col-md-4 reveal">
+                <div class="stat-card">
+                    <h2>10+</h2>
+                    <p>Piso Wi-Fi Setups</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 reveal">
+                <div class="stat-card">
+                    <h2>99%</h2>
+                    <p>Client Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container-fluid px-3 px-md-5">
+            <div class="text-center mb-5 reveal">
+                <h2 class="section-title">
+                    Why Choose Us?
+                </h2>
+
+                <p class="section-subtitle">
+                    We provide dependable network installations, technical support, and comprehensive solutions
+                    designed for performance, stability, and affordability.
+                </p>
+            </div>
+
+            <div class="row g-3 g-md-4">
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="feature-card">
+                        <div class="icon-box">
+                            <i class="bi bi-wifi"></i>
+                        </div>
+
+                        <h4>Reliable Connectivity</h4>
+
+                        <p>
+                            Stable internet solutions configured for maximum
+                            coverage and performance across your premises.
+                        </p>
                     </div>
-                    <p>From a home router to a community hotspot, explore our core services and find a setup that fits
-                        your needs.</p>
                 </div>
-                <div class="service-grid">
-                    <article class="service-card service-card-blue">
-                        <div class="service-topline"><span>01 — EVERYDAY CONNECTIVITY</span><span aria-hidden="true">↗</span></div>
-                        <div class="service-icon icon-router" aria-hidden="true"><span></span><span></span><span></span></div>
-                        <h3>Internet installation</h3>
-                        <p>Get your home or business online with network planning, router setup, and tidy cable
-                            management.</p>
-                        <a href="#contact" class="card-link">Ask about internet setup <span aria-hidden="true">→</span></a>
-                    </article>
-                    <article class="service-card service-card-green">
-                        <div class="service-topline"><span>02 — SHARED ACCESS</span><span aria-hidden="true">↗</span></div>
-                        <div class="service-icon icon-wifi" aria-hidden="true"><span></span><span></span><span></span></div>
-                        <h3>Piso Wi-Fi setup</h3>
-                        <p>Set up a community Wi-Fi hotspot with machine installation, hotspot configuration, and user
-                            access management.</p>
-                        <a href="#contact" class="card-link">Ask about Piso Wi-Fi <span aria-hidden="true">→</span></a>
-                    </article>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="feature-card">
+                        <div class="icon-box">
+                            <i class="bi bi-router"></i>
+                        </div>
+
+                        <h4>Professional Setup</h4>
+
+                        <p>
+                            Organized installation with proper cable management
+                            and optimized network configuration.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="feature-card">
+                        <div class="icon-box">
+                            <i class="bi bi-headset"></i>
+                        </div>
+
+                        <h4>Technical Support</h4>
+
+                        <p>
+                            Fast assistance and troubleshooting whenever your
+                            network or devices need attention or maintenance.
+                        </p>
+                    </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section class="contact-section section-wrap" id="contact">
-            <div class="contact-card">
-                <div>
-                    <div class="section-kicker">Let's get you connected <span>03 / 03</span></div>
-                    <h2>Not sure where<br>to <span>start?</span></h2>
-                    <p>Ask the Kuya Mark Wi-Fi assistant about services, setup, or the company. It answers common
-                        questions using information built into this page.</p>
-                </div>
-                <button class="button button-light" type="button" data-chat-open>Chat with us <span aria-hidden="true">↗</span></button>
+    <!-- PROJECT GALLERY -->
+    <section id="gallery" class="py-5 bg-white">
+        <div class="container-fluid px-3 px-md-5">
+
+            <div class="text-center mb-5 reveal">
+                <h2 class="section-title">
+                    Our Recent Installations
+                </h2>
+
+                <p class="section-subtitle">
+                    A glimpse of our completed projects, professional installations,
+                    and technical services delivered for homes, businesses, schools,
+                    and community establishments.
+                </p>
             </div>
-        </section>
-    </main>
 
-    <footer class="site-footer">
-        <a class="brand" href="#home">
-            <img src="logo.png" alt="" width="40" height="40">
-            <span>Kuya Mark <span class="brand-light">Wi-Fi</span></span>
-        </a>
-        <p>Internet and Piso Wi-Fi installation services.</p>
-        <span class="copyright">© <span id="current-year"></span> Kuya Mark Wi-Fi</span>
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+                        <img src="images/install1.jpg" class="img-fluid" alt="Piso WiFi Installation">
+                        <div class="card-body">
+                            <h5 class="fw-bold">Piso Wi-Fi Installation</h5>
+                            <p class="text-muted mb-0">
+                                Complete hotspot setup with router configuration,
+                                cable management, and bandwidth optimization.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+                        <img src="images/install2.jpg" class="img-fluid" alt="Internet Installation">
+                        <div class="card-body">
+                            <h5 class="fw-bold">Home Internet Setup</h5>
+                            <p class="text-muted mb-0">
+                                Professional router installation and Wi-Fi coverage
+                                optimization for residential clients.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+                        <img src="images/install3.jpg" class="img-fluid" alt="Computer Repair">
+                        <div class="card-body">
+                            <h5 class="fw-bold">Computer Repair Service</h5>
+                            <p class="text-muted mb-0">
+                                Hardware maintenance, upgrades, and software
+                                troubleshooting completed for clients.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+                        <img src="images/install4.jpg?v=1.0.1" class="img-fluid" alt="Network Installation">
+                        <div class="card-body">
+                            <h5 class="fw-bold">Office Network Setup</h5>
+                            <p class="text-muted mb-0">
+                                Structured cabling and network deployment for
+                                offices and commercial establishments.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+                        <img src="images/install5.jpg" class="img-fluid" alt="Printer Installation">
+                        <div class="card-body">
+                            <h5 class="fw-bold">Printer Installation</h5>
+                            <p class="text-muted mb-0">
+                                Network printer configuration and maintenance for
+                                schools and businesses.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+                        <img src="images/install6.jpg" class="img-fluid" alt="Technical Services">
+                        <div class="card-body">
+                            <h5 class="fw-bold">Technical Support</h5>
+                            <p class="text-muted mb-0">
+                                On-site troubleshooting, maintenance, and technical
+                                assistance for various IT-related services.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" style="background:#f1f5f9;">
+        <div class="container-fluid px-3 px-md-5">
+
+            <!-- Section Header -->
+            <div class="text-center mb-5 reveal">
+                <h2 class="section-title">
+                    Internet Plans
+                </h2>
+
+                <p class="section-subtitle">
+                    Fast, reliable, and affordable internet plans with premium equipment included.
+                </p>
+            </div>
+
+            <!-- Pricing Cards -->
+            <div class="row g-4 justify-content-center">
+
+                <!-- 25 Mbps Plan -->
+                <div class="col-md-6 col-lg-5 reveal">
+                    <div class="service-card text-center">
+
+                        <span class="service-label">
+                            Best Value
+                        </span>
+
+                        <div class="icon-box mx-auto">
+                            <i class="bi bi-wifi"></i>
+                        </div>
+
+                        <h4>25 Mbps Plan</h4>
+
+                        <h2 class="fw-bold text-primary my-3">
+                            ₱799<span class="fs-6 fw-normal">/month</span>
+                        </h2>
+
+                        <ul class="list-unstyled text-start mt-4">
+                            <li class="mb-2">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Up to <strong>25 Mbps</strong> Speed
+                            </li>
+
+                            <li class="mb-2">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                UPS Included (Up to <strong>3 Hours Backup</strong>)
+                            </li>
+
+                            <li class="mb-2">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Dual Band Router (2.4GHz & 5GHz)
+                            </li>
+
+                            <li class="mb-2">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Professional Installation
+                            </li>
+
+                            <li>
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Technical Support
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <!-- 50 Mbps Plan -->
+                <div class="col-md-6 col-lg-5 reveal">
+                    <div class="service-card text-center border border-primary border-3">
+
+                        <span class="service-label">
+                            Most Popular
+                        </span>
+
+                        <div class="icon-box mx-auto">
+                            <i class="bi bi-lightning-charge-fill"></i>
+                        </div>
+
+                        <h4>50 Mbps Plan</h4>
+
+                        <h2 class="fw-bold text-primary my-3">
+                            ₱1,199<span class="fs-6 fw-normal">/month</span>
+                        </h2>
+
+                        <ul class="list-unstyled text-start mt-4">
+                            <li class="mb-2">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Up to <strong>50 Mbps</strong> Speed
+                            </li>
+
+                            <li class="mb-2">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                UPS Included (Up to <strong>3 Hours Backup</strong>)
+                            </li>
+
+                            <li class="mb-2">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Dual Band Router (2.4GHz & 5GHz)
+                            </li>
+
+                            <li class="mb-2">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Professional Installation
+                            </li>
+
+                            <li>
+                                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                Technical Support
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Installation & Billing Information -->
+            <div class="row justify-content-center mt-5 reveal">
+                <div class="col-lg-10">
+                    <div class="service-card p-4 border border-primary border-2">
+
+                        <h3 class="fw-bold text-primary mb-4 text-center">
+                            <i class="bi bi-info-circle-fill me-2"></i>
+                            Installation & Billing Information
+                        </h3>
+
+                        <div class="row g-4">
+
+                            <div class="col-md-4">
+                                <div class="text-center">
+                                    <i class="bi bi-tools fs-1 text-primary mb-3"></i>
+                                    <h5 class="fw-bold">Installation Fee</h5>
+                                    <p class="mb-0">
+                                        A <strong>one-time installation fee of ₱1,500</strong> is required for every new internet connection.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="text-center">
+                                    <i class="bi bi-gift-fill fs-1 text-primary mb-3"></i>
+                                    <h5 class="fw-bold">1 Month Free Internet</h5>
+                                    <p class="mb-0">
+                                        The installation fee is <strong>separate from your one (1) month free internet service</strong>. The free month remains a promotional benefit and is not applied toward the installation cost.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="text-center">
+                                    <i class="bi bi-calendar-check-fill fs-1 text-primary mb-3"></i>
+                                    <h5 class="fw-bold">Billing Schedule</h5>
+                                    <p class="mb-0">
+                                        Your regular monthly billing will begin <strong>one (1) month after the official installation date</strong>. This allows you to enjoy your complimentary first month before your first payment becomes due.
+                                    </p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <hr class="my-4">
+
+                        <div class="text-center">
+                            <p class="mb-0 text-muted">
+                                <i class="bi bi-exclamation-circle-fill text-primary me-2"></i>
+                                <strong>Note:</strong> Our installation team will provide your official installation date and billing schedule upon successful installation for your reference.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" style="background: white;">
+        <div class="container-fluid px-3 px-md-5">
+            <div class="text-center mb-5 reveal">
+                <h2 class="section-title">
+                    Our Services
+                </h2>
+
+                <p class="section-subtitle">
+                    Complete networking, technical support, and professional solutions tailored
+                    to your specific needs and requirements.
+                </p>
+            </div>
+
+            <div class="row g-3 g-md-4">
+                <!-- WiFi Services -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="service-card">
+                        <span class="service-label">WiFi Services</span>
+                        <div class="icon-box">
+                            <i class="bi bi-globe"></i>
+                        </div>
+
+                        <h4>Internet Installation</h4>
+
+                        <p>
+                            Router configuration, Wi-Fi deployment,
+                            network expansion, professional cable management,
+                            and complete internet setup for homes and businesses.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Piso WiFi -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="service-card">
+                        <span class="service-label">Business Solutions</span>
+                        <div class="icon-box">
+                            <i class="bi bi-cash-coin"></i>
+                        </div>
+
+                        <h4>Piso Wi-Fi Installation</h4>
+
+                        <p>
+                            Complete Piso Wi-Fi system installation,
+                            hotspot configuration, efficient user management,
+                            and bandwidth optimization for maximum revenue.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Computer Repair -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="service-card">
+                        <span class="service-label">Technical Support</span>
+                        <div class="icon-box">
+                            <i class="bi bi-laptop"></i>
+                        </div>
+
+                        <h4>Computer Repair & Maintenance</h4>
+
+                        <p>
+                            PC troubleshooting, virus removal, software installation,
+                            hardware upgrades, system optimization, and preventive maintenance.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Printer Services -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="service-card">
+                        <span class="service-label">Technical Support</span>
+                        <div class="icon-box">
+                            <i class="bi bi-printer"></i>
+                        </div>
+
+                        <h4>Printer Setup & Repair</h4>
+
+                        <p>
+                            Printer installation, driver configuration, network printing setup,
+                            troubleshooting, cartridge replacement, and maintenance services.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Capstone/Projects -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="service-card">
+                        <span class="service-label">Technical Expertise</span>
+                        <div class="icon-box">
+                            <i class="bi bi-code-slash"></i>
+                        </div>
+
+                        <h4>Capstone Projects & Tech Solutions</h4>
+
+                        <p>
+                            Assistance with academic capstone projects, technical implementation,
+                            system integration, and custom technology solutions for your needs.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Other Technical Services -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="service-card">
+                        <span class="service-label">Miscellaneous</span>
+                        <div class="icon-box">
+                            <i class="bi bi-tools"></i>
+                        </div>
+
+                        <h4>Other Technical Services</h4>
+
+                        <p>
+                            Custom solutions, device setup, software configuration,
+                            data recovery, backup services, and comprehensive technical consulting.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA - IMPROVED SECTION -->
+    <section class="cta-section reveal">
+        <div class="container-fluid px-3 px-md-5">
+            <div class="cta-content">
+                <div class="cta-header">
+                    <h2>Ready To Get Started?</h2>
+                    <p>
+                        Transform your connectivity and technical needs with our professional, reliable,
+                        and affordable services. Let's build something great together!
+                    </p>
+                </div>
+
+                <div class="cta-features">
+                    <div class="cta-feature-item">
+                        <i class="bi bi-lightning-fill"></i>
+                        <h5>Fast Setup</h5>
+                        <p>Quick installation with minimal downtime for your operations</p>
+                    </div>
+
+                    <div class="cta-feature-item">
+                        <i class="bi bi-shield-check"></i>
+                        <h5>Trusted Service</h5>
+                        <p>Reliable professionals you can depend on for quality work</p>
+                    </div>
+
+                    <div class="cta-feature-item">
+                        <i class="bi bi-graph-up"></i>
+                        <h5>Cost Effective</h5>
+                        <p>Affordable pricing without compromising on quality or service</p>
+                    </div>
+                </div>
+
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn-cta-primary">
+                        <i class="bi bi-telephone-fill"></i>
+                        Get In Touch Now
+                    </a>
+                    <a href="#services" class="btn-cta-secondary">
+                        <i class="bi bi-arrow-right"></i>
+                        Learn More
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container-fluid px-3 px-md-5">
+            <div class="contact-box reveal">
+                <div class="text-center mb-5">
+                    <h2 class="section-title">
+                        Contact Us
+                    </h2>
+
+                    <p class="text-muted">
+                        Reach out through any of the channels below. We're here to help!
+                    </p>
+                </div>
+
+                <div class="row mt-5 text-center g-4">
+
+                    <!-- Mobile Number -->
+                    <div class="col-md-6 col-lg-3 contact-item">
+                        <i class="bi bi-phone-fill"></i>
+
+                        <h5 class="mt-3">
+                            Mobile Number
+                        </h5>
+
+                        <a href="tel:+639511816599" title="Call our mobile number">
+                            +63 951 181 6599
+                        </a>
+                    </div>
+
+                    <!-- Landline -->
+                    <div class="col-md-6 col-lg-3 contact-item">
+                        <i class="bi bi-telephone-fill"></i>
+
+                        <h5 class="mt-3">
+                            Landline
+                        </h5>
+
+                        <a href="tel:0558573959" title="Call our landline">
+                            055 857 3959
+                        </a>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="col-md-6 col-lg-3 contact-item">
+                        <i class="bi bi-envelope-fill"></i>
+
+                        <h5 class="mt-3">
+                            Email Address
+                        </h5>
+
+                        <a href="mailto:00anteja23@gmail.com" title="Email us">
+                            00anteja23@gmail.com
+                        </a>
+                    </div>
+
+                    <!-- Website -->
+                    <div class="col-md-6 col-lg-3 contact-item">
+                        <i class="bi bi-globe"></i>
+
+                        <h5 class="mt-3">
+                            Official Website
+                        </h5>
+
+                        <a href="https://kuyamarkwifi.com" target="_blank" rel="noopener noreferrer" title="Visit our website">
+                            kuyamarkwifi.com
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Facebook -->
+                <div class="text-center mt-5">
+                    <i class="bi bi-facebook fs-2 text-primary"></i>
+
+                    <h5 class="mt-2">Facebook</h5>
+
+                    <a href="https://www.facebook.com/markchito" target="_blank" rel="noopener noreferrer" title="Visit our Facebook">
+                        facebook.com/markchito
+                    </a>
+                </div>
+
+                <div class="text-center mt-4">
+                    <button class="btn btn-primary rounded-pill" type="button" data-chat-open>
+                        Ask our Wi-Fi assistant
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST -->
+    <section id="trust" style="background:#f8fafc;">
+        <div class="container-fluid px-3 px-md-5">
+
+            <div class="text-center mb-5 reveal">
+                <h2 class="section-title">
+                    Licensed & Registered Business
+                </h2>
+
+                <p class="section-subtitle">
+                    Kuya Mark Wi-Fi is a registered local business committed to providing reliable internet and technical services with professionalism and transparency.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-6 reveal">
+
+                    <div class="service-card h-100 text-center">
+
+                        <div class="icon-box mx-auto">
+                            <i class="bi bi-patch-check-fill"></i>
+                        </div>
+
+                        <h4>Registered Business</h4>
+
+                        <p class="mb-4">
+                            We operate as a registered business and comply with local government requirements, giving our customers confidence and peace of mind.
+                        </p>
+
+                        <!-- CERTIFICATES GRID -->
+                        <div class="row g-3 certificate-grid">
+
+                            <div class="col-6">
+                                <div class="certificate-card">
+                                    <div class="certificate-image">
+                                        <img src="images/barangay-certificate.png" alt="Barangay Certificate">
+                                    </div>
+
+                                    <div class="certificate-body">
+                                        <h6>Barangay Certificate</h6>
+
+                                        <button class="btn btn-primary btn-sm rounded-pill" data-bs-toggle="modal" data-bs-target="#certificateModal" data-image="images/barangay-certificate.png" data-title="Barangay Certificate">
+                                            <i class="bi bi-arrows-fullscreen"></i> View
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-6">
+                                <div class="certificate-card">
+                                    <div class="certificate-image">
+                                        <img src="images/dti-certificate.png" alt="DTI Certificate">
+                                    </div>
+
+                                    <div class="certificate-body">
+                                        <h6>DTI Certificate</h6>
+
+                                        <button class="btn btn-primary btn-sm rounded-pill" data-bs-toggle="modal" data-bs-target="#certificateModal" data-image="images/dti-certificate.png" data-title="DTI Certificate">
+                                            <i class="bi bi-arrows-fullscreen"></i> View
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6 reveal">
+
+                    <div class="service-card h-100">
+
+                        <div class="icon-box">
+                            <i class="bi bi-geo-alt-fill"></i>
+                        </div>
+
+                        <h4>Service Coverage</h4>
+
+                        <p>
+                            We currently provide internet installation, Piso Wi-Fi deployment, computer repair, and technical services within:
+                        </p>
+
+                        <div class="alert alert-primary mt-4">
+
+                            <h5 class="fw-bold mb-2">
+                                📍 Brgy. Dao, Oras, Eastern Samar
+                            </h5>
+
+                            <p class="mb-0">
+                                Serving households, businesses, schools, and community establishments with fast and dependable technical support.
+                            </p>
+
+                        </div>
+
+                        <hr>
+
+                        <div class="d-flex align-items-center gap-3">
+
+                            <i class="bi bi-shield-check text-success fs-2"></i>
+
+                            <div>
+                                <strong>Trusted Local Provider</strong><br>
+                                Registered • Reliable • Community-Based
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container-fluid px-3 px-md-5">
+            <div class="text-center">
+                <img src="logo.png" alt="Logo" height="70" class="mb-3 rounded-circle">
+
+                <h5>Kuya Mark Wi-Fi</h5>
+
+                <p class="mb-0 mt-4" style="font-size: 0.85rem; color: #94a3b8;">
+                    © <span id="current-year"></span> Kuya Mark Wi-Fi. All Rights Reserved.
+                </p>
+            </div>
+        </div>
     </footer>
 
     <section class="chat-widget" aria-label="Kuya Mark Wi-Fi chat assistant">
@@ -153,13 +873,12 @@
             </div>
             <div class="chat-disclaimer">I'm a simple FAQ assistant. I only know the company information on this page.</div>
             <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions">
-                <div class="message message-assistant">Hi there! I'm the Kuya Mark Wi-Fi assistant. What would you like
-                    to know?</div>
+                <div class="message message-assistant">Hi there! I'm the Kuya Mark Wi-Fi assistant. What would you like to know?</div>
             </div>
             <div class="quick-questions" aria-label="Suggested questions">
                 <button type="button" data-question="What services do you offer?">Services</button>
-                <button type="button" data-question="Who is Kuya Mark?">About Kuya Mark</button>
-                <button type="button" data-question="How can I get started?">Get started</button>
+                <button type="button" data-question="Who is the owner?">About the owner</button>
+                <button type="button" data-question="What internet plans do you offer?">Internet plans</button>
             </div>
             <form class="chat-form" id="chat-form">
                 <label class="visually-hidden" for="chat-input">Ask a question</label>
@@ -174,6 +893,48 @@
             <span class="launcher-icon" aria-hidden="true">✳</span><span class="launcher-label">Ask us</span>
         </button>
     </section>
+
+    <!-- Modal for Certificate Viewing -->
+    <div class="modal fade" id="certificateModal" tabindex="-1">
+
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title" id="certificateTitle">
+                        Certificate
+                    </h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+                    </button>
+
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <img id="certificateImage" src="" class="img-fluid rounded shadow" alt="Certificate">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Scroll to Top -->
+    <div class="scroll-to-top" id="scrollToTop" title="Back to top">
+        <i class="bi bi-chevron-up"></i>
+    </div>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom Script -->
+    <script src="index-script.js?v=1.2"></script>
 </body>
 
 </html>

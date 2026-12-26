@@ -23,6 +23,7 @@ body {
     color: var(--brand-color);
 }
 
+
 .status-badge {
     padding: 0.35em 0.7em;
     font-size: 0.85rem;
